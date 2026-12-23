@@ -1,7 +1,7 @@
 import { useQueryClient } from "@tanstack/react-query"
 import { ErrorMessage, Field, Form, Formik } from "formik"
 import * as Yup from "yup"
-import useAuthMutation from "../../../hooks/auth-mutation/Index"
+import useAuthMutation from "../../../hooks/auth-mutation"
 import { setItem } from "../../../hooks/local-storage/index"
 import { addAccount } from "../../../services/api/post-data/AddAccount"
 import { useTranslation } from "react-i18next"

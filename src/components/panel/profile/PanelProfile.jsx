@@ -5,7 +5,7 @@ import { ProfileNavigates } from "./navigates/ProfileNavigates";
 import { useDispatch, useSelector } from "react-redux";
 import userIcon from "../../../assets/icons/panel/user-circle-svgrepo-com.svg";
 import { Fragment, useEffect } from "react";
-import { getCurrentPicture } from "../../../hooks/profile-picture/Index";
+import { getCurrentPicture } from "../../../hooks/profile-picture";
 import { useTranslation } from "react-i18next";
 import {
   clearCurrentContent,

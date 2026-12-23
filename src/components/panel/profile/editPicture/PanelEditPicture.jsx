@@ -10,7 +10,7 @@ import { useMutation, useQueryClient } from "@tanstack/react-query"
 import { useEffect } from "react"
 import toast from "react-hot-toast"
 import { addProfileImage } from "../../../../services/api/post-data/AddProfileImage"
-import { getCurrentPicture } from "../../../../hooks/profile-picture/Index"
+import { getCurrentPicture } from "../../../../hooks/profile-picture"
 import { useTranslation } from "react-i18next"
     
 

@@ -6,7 +6,7 @@ import mailIcon from "../../../assets/icons/auth/mail-02-stroke-rounded 1.svg"
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { useRef } from "react";
-import useAuthMutation from "../../../hooks/auth-mutation/Index"
+import useAuthMutation from "../../../hooks/auth-mutation"
 import { useTranslation } from "react-i18next"
 const ForgetPassStep01 = () => {
 

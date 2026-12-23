@@ -1,12 +1,12 @@
 import * as Yup from "yup"
 import { useNavigate, useLocation } from "react-router-dom"
-import { setItem } from "../../../hooks/local-storage/Index"
+import { setItem } from "../../../hooks/local-storage"
 import { loginVerifyRequest } from "../../../services/api/post-data/Login"
 import { TwoStepVerification } from "../twoStepVerification/TwoStepVerification"
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { useRef } from "react";
-import useAuthMutation from "../../../hooks/auth-mutation/Index"
+import useAuthMutation from "../../../hooks/auth-mutation"
 import { useTranslation } from "react-i18next"
 const LoginVerification = () => {
 

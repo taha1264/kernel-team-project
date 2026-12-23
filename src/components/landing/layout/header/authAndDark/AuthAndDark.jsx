@@ -9,7 +9,7 @@ import userIcon from "../../../../../assets/icons/panel/user-circle-svgrepo-com.
 import { useDispatch } from "react-redux";
 import { useTranslation } from "react-i18next";
 import { setUserInfo } from "../../../../../hooks/redux/ProfileInfoSlice";
-import { getCurrentPicture } from "../../../../../hooks/profile-picture/Index";
+import { getCurrentPicture } from "../../../../../hooks/profile-picture";
 import { getItem } from "../../../../../hooks/local-storage";
 
 const AuthAndDark = ({parentStyle}) => {

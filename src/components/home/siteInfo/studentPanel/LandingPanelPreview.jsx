@@ -1,6 +1,6 @@
 import { useTranslation } from "react-i18next"
 import { useSelector } from "react-redux"
-import { getCurrentPicture } from "../../../../hooks/profile-picture/Index"
+import { getCurrentPicture } from "../../../../hooks/profile-picture"
 import { getItem } from "../../../../hooks/local-storage/index"
 import { GB } from "country-flag-icons/react/1x1"
 import iranFlag from '../../../../assets/pictures/home/iran_flag.jpg'

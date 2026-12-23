@@ -6,7 +6,7 @@ import backIcon from "../../../assets/icons/auth/arrow-move-up-left-stroke-round
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { useRef } from "react";
-import useAuthMutation from "../../../hooks/auth-mutation/Index"
+import useAuthMutation from "../../../hooks/auth-mutation"
 import { useTranslation } from "react-i18next"
 
 const RegisterStep02 = () => {

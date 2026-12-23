@@ -12,7 +12,7 @@ import { getProfileInfo } from "../../../../services/api/get-data/GetProfileInfo
 import { useEffect } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { setUserInfo } from "../../../../hooks/redux/ProfileInfoSlice";
-import { getCurrentPicture } from "../../../../hooks/profile-picture/Index";
+import { getCurrentPicture } from "../../../../hooks/profile-picture";
 import { PanelNotifications } from "../../notifications/PanelNotifications";
 import { PageTour } from "../../../common/tour/PageTour";
 import { dashboardSteps } from "../../../../configs/tours/DashboardTour";

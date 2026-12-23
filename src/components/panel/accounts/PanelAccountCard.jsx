@@ -2,7 +2,7 @@ import { useMutation, useQueryClient } from "@tanstack/react-query"
 import toast from "react-hot-toast"
 import userIcon from "../../../assets/icons/panel/user-circle-svgrepo-com.svg"
 import { setItem } from "../../../hooks/local-storage/index"
-import { getCurrentPicture } from "../../../hooks/profile-picture/Index"
+import { getCurrentPicture } from "../../../hooks/profile-picture"
 import { activeAccount, removeAccount } from "../../../services/api/patch-data/MultiAccount"
 import { useTranslation } from "react-i18next"
 

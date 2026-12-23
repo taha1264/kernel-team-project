@@ -1,5 +1,5 @@
 import axios from "axios";
-import { getItem, removeItem } from "../../hooks/local-storage/Index";
+import { getItem, removeItem } from "../../hooks/local-storage";
 import i18n from "../../i18n";
 const baseURL = import.meta.env.VITE_BASE_URL;
 
