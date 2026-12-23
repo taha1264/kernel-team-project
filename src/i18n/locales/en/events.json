@@ -1,0 +1,38 @@
+{
+    "header": {
+        "title": "Academy events",
+        "list": "Events list",
+        "des": "We provide you with events that can be useful for your progress and learning"
+    },
+    "sort": {
+        "nearest": "Nearest",
+        "cheapest": "Cheapest",
+        "capacity": "Highest capacity"
+    },
+    "status": {
+        "upcoming": "Upcoming",
+        "live": "Live",
+        "finished": "Finished"
+    },
+    "type": {
+        "inPerson": "In person",
+        "online": "Online"
+    },
+    "free": "Free",
+    "capacity": "{{value}} seats",
+    "viewDetails": "View event details",
+    "detail": {
+        "registeredCount": "people registered",
+        "instructor": "Instructor",
+        "address": "Address",
+        "meetingLink": "Meeting link",
+        "register": "Register",
+        "registered": "You are registered"
+    },
+    "toast": {
+        "registered": "You are registered",
+        "profileIncomplete": "You need to complete at least 80% of your profile to register",
+        "loginFirst": "Please log in first",
+        "userInfoError": "There was a problem loading your account information"
+    }
+}

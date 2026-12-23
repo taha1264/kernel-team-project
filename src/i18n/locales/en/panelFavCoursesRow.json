@@ -1,0 +1,8 @@
+{
+    "money": "Toman",
+    "toast": {
+        "success1": "Course booked successfully",
+        "success2": "Removed from favorites",
+        "error": "Something went wrong"
+    }
+}

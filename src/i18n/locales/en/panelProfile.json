@@ -1,0 +1,46 @@
+{
+    "text1": "Select your location on the map",
+    "text2": "Confirm location",
+    "text3": "Apply changes",
+    "navigates": {
+        "note1": "Personal information",
+        "note2": "Profile photo",
+        "note3": "Residential address",
+        "note4": "Links"
+    },
+    "upper": {
+        "text1": "Anonymous",
+        "text2": "Unknown",
+        "text3": "Student",
+        "note4": "Links"
+    },
+    "left": {
+        "text1": "About me",
+        "text2": "Anonymous person",
+        "text3": "I am a noob student who is too lazy to write four lines about myself. Anyway, I hope I can get out of noobism and find a job in the digital world, thank you all 😊"
+    },
+    "toast": {
+        "success": "Your information was successfully updated",
+        "loading": "Loading",
+        "error": "A problem occurred"
+    },
+    "myTelegram": {
+        "url": "The link entered is not valid",
+        "min": "Just give it a try"
+    },
+    "myLinkedin": {
+        "min": "Don't bother"
+    },
+    "fieldTell": {
+        "label": "Telegram",
+        "fieldName": "myTelegram",
+        "FieldId": "useTelegram",
+        "holder": "Enter your Telegram link"
+    },
+    "fieldLinkedin": {
+        "label": "Linkedin",
+        "fieldName": "myLinkedin",
+        "FieldId": "useLinkedin",
+        "holder": "Enter your LinkedIn link"
+    }
+}

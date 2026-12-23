@@ -1,0 +1,34 @@
+{
+    "textTop": "My events",
+    "empty": "No events to show",
+    "top": {
+        "text1": "Search events"
+    },
+    "content": {
+        "text1": "Event title",
+        "text2": "Instructor",
+        "text3": "Type",
+        "text4": "Date",
+        "text5": "Status"
+    },
+    "status": {
+        "upcoming": "Upcoming",
+        "live": "Live",
+        "finished": "Finished"
+    },
+    "approval": {
+        "pending": "Pending approval",
+        "approved": "Approved",
+        "pendingNotice": "{{num}} event(s) waiting for admin approval"
+    },
+    "view": "View event",
+    "loadingError": {
+        "text1": "Failed to load data"
+    },
+    "tour": {
+        "intro": "This section lists the events you've registered for. At the top you can search for a specific event, and below it you'll find the table of your events.",
+        "search": "Type the event title here and press Enter or click the blue search button to show only matching events. To go back to the full list, clear the box and search again.",
+        "list": "For each event you can see its title, instructor, type (for example in person or online), date and status. Events are sorted from the newest date to the oldest. The status is one of three: \"Upcoming\" means it hasn't started yet, \"Live\" (shown in red) means today is the event day, and \"Finished\" means it's over. Click the eye icon to open that event's details page.",
+        "pagination": "Each page shows 5 events. If you have more than that, use the page numbers or the arrows next to them to move between pages."
+    }
+}

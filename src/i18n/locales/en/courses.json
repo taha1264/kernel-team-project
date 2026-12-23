@@ -1,0 +1,36 @@
+{
+  "header": {
+    "title": "A variety of courses!",
+    "subtitle": "We offer a variety of specialized training courses that help you take your programming and coding skills to the next level.",
+    "list": "Courses list"
+  },
+  "sort": {
+    "order": "Sort",
+    "mostPopular": "Most popular",
+    "mostLiked": "Most liked",
+    "topRated": "Top rated",
+    "clear": "Clear",
+    "searchPlaceholder": "Search ..."
+  },
+  "filter": {
+    "toggle": "Sort & filter",
+    "select": "Select",
+    "search": "Search courses",
+    "searchPlaceholder": "Search ...",
+    "category": "Category",
+    "level": "Level",
+    "teachers": "Teachers",
+    "price": "Price",
+    "from": "From",
+    "to": "To",
+    "date": "Course date",
+    "datePlaceholder": "Day/Month/Year"
+  },
+  "errors": {
+    "generic": "Something went wrong",
+    "list": "Failed to load the courses list",
+    "category": "Failed to load the categories list",
+    "level": "Failed to load the levels list",
+    "teachers": "Failed to load the teachers list"
+  }
+}

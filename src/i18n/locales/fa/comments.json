@@ -1,0 +1,25 @@
+{
+  "loading": "در حال بارگذاری...",
+  "genericError": "خطایی رخ داده است",
+  "problem": "مشکلی پیش آمده",
+  "voteSaved": "نظر شما ثبت شد",
+  "voteDeleted": "نظر شما حذف شد",
+  "awaitingApproval": "نظر شما در انتظار تایید است",
+  "alreadyVoted": "شما قبلا نظرتون رو ثبت کردید",
+  "unknownUser": "نام کاربری نامشخص",
+  "like": "لایک",
+  "dislike": "دیسلایک",
+  "reply": "جواب دادن",
+  "closeReply": "بستن",
+  "titlePlaceholder": "عنوان نظر را وارد کنید",
+  "bodyPlaceholder": "نظر خود را بنویسید",
+  "submit": "ثبت نظر",
+  "validation": {
+    "titleRequired": "وارد کردن عنوان اجباریه",
+    "titleMin": "یکم به خودت زحمت بده",
+    "titleMax": "دیگه تومار ننویس که",
+    "bodyRequired": "اگه نمیخوای نظر بدی وقت مارو نگیر",
+    "bodyMin": "خسته نشی",
+    "bodyMax": "چخبره؟"
+  }
+}

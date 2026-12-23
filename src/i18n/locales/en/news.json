@@ -1,0 +1,30 @@
+{
+  "header": {
+    "title": "Academy News & Articles",
+    "subtitle": "We bring you news and articles that can help you grow and learn",
+    "list": "News & articles list"
+  },
+  "sort": {
+    "order": "Sort",
+    "mostViewed": "Most viewed",
+    "mostLiked": "Most liked",
+    "topRated": "Top rated",
+    "clear": "Clear",
+    "searchPlaceholder": "Search ..."
+  },
+  "filter": {
+    "toggle": "Sort & filter",
+    "select": "Select",
+    "search": "Search news",
+    "search1": "Search events",
+    "searchPlaceholder": "Search ...",
+    "category": "Category",
+    "date": "Publish date",
+    "from": "From",
+    "to": "To",
+    "datePlaceholder": "Day/Month/Year"
+  },
+  "errors": {
+    "category": "Failed to load the categories list"
+  }
+}

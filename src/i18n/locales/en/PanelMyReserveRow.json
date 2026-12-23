@@ -1,0 +1,38 @@
+{
+    "textTop": "My Reservation",
+    "money": "Toman",
+
+    "statusStyles": {
+        "approved": "Approved",
+        "pending": "Waiting for admin"
+    },
+    "payModal": {
+        "question": "Are you sure about your purchase?",
+        "buttonsNote": "Go to payment gateway"
+    },
+    "top": {
+        "text1": "Search for course",
+        "text2": "Date",
+        "text3": "Sort"
+    },
+    "button": {
+        "text1": "Approved",
+        "text2": "Waiting for admin",
+        "text3": "✕ Delete"
+    },
+    "content": {
+        "text1": "Course name",
+        "text2": "Course instructor",
+        "text3": "Course start",
+        "text4": "Course price",
+        "text5": "Registration status"
+    },
+    "loading": {
+        "text1": "In progress"
+    },
+    "toast": {
+        "success": "Reservation successfully deleted",
+        "error": "Something went wrong",
+        "successLink": "Payment link sent to you"
+    }
+}

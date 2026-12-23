@@ -1,0 +1,14 @@
+{
+    "textDelete": "Delete photo",
+    "textAdd": "Add photo",
+    "textSizeFrame": "Frame size ( 236*236 )",
+    "textChoice": "Choose original photo",
+    "toast": {
+        "loading": "Loading",
+        "success": "Photo successfully deleted",
+        "success1": "Photo successfully added",
+        "success2": "Your profile photo has been successfully changed",
+        "error": "Something went wrong",
+        "error1": "Photo selection failed"
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "text1": "I'd like to enable two-step login",
+    "text2": "Save security settings",
+    "text3": "Change password",
+    "fieldEmail": {
+        "fieldId": "emailForTwoStepActive",
+        "label": "Recovery email",
+        "fieldName": "recoveryEmail",
+        "holder": "Enter your recovery email address"
+    },
+    "fieldIdTell": {
+        "fieldId": "telegramForTwoStepActive",
+        "label": "Telegram username",
+        "fieldName": "telegramUsername",
+        "holder": "Enter your Telegram username"
+    },
+    "fieldPass": {
+        "fieldId": "changePassCurrent",
+        "label": "Current password",
+        "fieldName": "oldPassword",
+        "holder": "The password you currently use"
+    },
+    "fieldNewPass": {
+        "fieldId": "changePassNew",
+        "label": "New password",
+        "fieldName": "newPassword",
+        "holder": "Password containing letters and numbers"
+    },
+    "recoveryEmail": {
+        "email": "The email address is invalid",
+        "required": "Recovery email is required"
+    },
+    "telegramUsername": {
+        "required": "Telegram username is required"
+    },
+    "oldPassword": {
+        "required": "Current password is required"
+    },
+    "newPassword": {
+        "required": "Recovery email is required",
+        "min": "Choose a stronger password",
+        "max": "Your password is too long"
+    },
+
+    "toast": {
+        "success": "Your information was updated successfully",
+        "error": "Something went wrong",
+        "loading": "Loading"
+    }
+}

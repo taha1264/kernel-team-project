@@ -1,0 +1,18 @@
+{
+    "top": {
+        "text1": "Latest Courses",
+        "text2": "View All",
+        "text3": "Close"
+    },
+    "list": {
+        "text1": "Course Name",
+        "text2": "About the Course",
+        "text3": "Course Instructors",
+        "text4": "Upload Date",
+        "text5": "Course Price"
+    },
+    "toast": {
+        "errorText1": "Something went wrong",
+        "errorText2": "A problem occurred"
+    }
+}

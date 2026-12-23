@@ -1,0 +1,30 @@
+{
+  "header": {
+    "date": "تاریخ",
+    "views": "بازدید",
+    "publisher": "منتشرکننده",
+    "save": "ذخیره",
+    "likeTitle": "لایک: {{count}}",
+    "dislikeTitle": "دیسلایک: {{count}}"
+  },
+  "toast": {
+    "favoriteAdded": "به علاقه‌مندی‌ها اضافه شد",
+    "favoriteRemoved": "این خبر از لیست علاقه‌مندی‌های شما حذف شد",
+    "likeAdded": "این خبر را پسندیدی",
+    "likeRemoved": "لایک شما حذف شد",
+    "dislikeAdded": "نظرت ثبت شد",
+    "profileIncomplete": "برای انجام این کار باید حداقل ۸۰٪ پروفایل خود را تکمیل کنید"
+  },
+  "content": {
+    "rateSuccess": "امتیاز شما با موفقیت ثبت شد",
+    "ratePending": "در حال ثبت امتیاز شما",
+    "averageRate": "میانگین امتیاز",
+    "rateIt": "امتیاز بدید"
+  },
+  "comments": {
+    "title": "نظرات",
+    "yourComment": "نظر شما",
+    "showMore": "نمایش بیشتر",
+    "showLess": "نمایش کمتر"
+  }
+}

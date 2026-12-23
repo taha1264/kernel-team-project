@@ -1,0 +1,17 @@
+{
+    "textTop": "Articles of Interest",
+    "top": {
+        "text1": "Search for news or articles",
+        "text2": "Publish date"
+    },
+    "content": {
+        "text1": "Title",
+        "text2": "About the article",
+        "text3": "Publisher",
+        "text4": "Publish date"
+    },
+    "loadingError": {
+        "text1": "Something went wrong",
+        "text2": "You don't have any news or articles yet"
+    }
+}

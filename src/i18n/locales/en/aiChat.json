@@ -1,0 +1,13 @@
+{
+  "openChat": "Chat with Kian",
+  "assistantName": "Kian",
+  "you": "You",
+  "clearHistory": "Clear history",
+  "close": "Close",
+  "placeholder": "Ask Kian anything...",
+  "send": "Send",
+  "startVoice": "Start voice chat",
+  "stopVoice": "End voice chat",
+  "working": "Working on your request...",
+  "loginFirst": "Please log in to your account first"
+}

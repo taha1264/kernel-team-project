@@ -1,0 +1,50 @@
+{
+    "text1": "مایل به ورود دو مرحله ای هستم",
+    "text2": "ذخیره تنظیمات امنیتی",
+    "text3": "تغییر رمز عبور",
+    "fieldEmail": {
+        "fieldId": "emailForTwoStepActive",
+        "label": "ایمیل بازیابی",
+        "fieldName": "recoveryEmail",
+        "holder": "آدرس ایمیل بازیابی خود را وارد کنید"
+    },
+    "fieldIdTell": {
+        "fieldId": "telegramForTwoStepActive" ,
+        "label": "نام کاربری تلگرام" ,
+        "fieldName": "telegramUsername" ,
+        "holder": "نام کاربری تلگرام خود را وارد کنید"
+    },
+    "fieldPass": {
+        "fieldId": "changePassCurrent",
+        "label": "رمز عبور فعلی",
+        "fieldName": "oldPassword",
+        "holder": "رمز عبوری که در حال حاضر استفاده می کنید"
+    },
+    "fieldNewPass": {
+        "fieldId": "changePassNew",
+        "label": "رمز عبور جدید",
+        "fieldName": "newPassword",
+        "holder": "رمز عبور شامل ارقام و حروف"
+    },
+    "recoveryEmail": {
+        "email": "آدرس ایمیل نامعتبر است",
+        "required": "وارد کردن ایمیل بازیابی اجباری است"
+    },
+    "telegramUsername": {
+        "required": "وارد کردن نام کاربری تلگرام اجباری است"
+    },
+    "oldPassword": {
+        "required": "وارد کردن رمز عبور فعلی اجباری است"
+    },
+    "newPassword": {
+        "required": "وارد کردن ایمیل بازیابی اجباری است",
+        "min": "رمز عبور قوی تری انتخاب کنید",
+        "max": "رمز عبورتان طولانی است"
+    },
+    
+    "toast": {
+        "success": "اطلاعات شما با موفقیت بروز شد",
+        "error": "مشکلی پیش آمده",
+        "loading": "درحال بارگذاری"
+    }
+}

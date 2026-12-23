@@ -1,0 +1,40 @@
+{
+    "textSearch": " جست جو کنید ... ",
+    "textHeader": "دانشجو",
+    "textError": "مشکلی پیش آمده است",
+    "note1": "آکادمی کدنویسی بحر",
+    "note2": "عمومی",
+    "text": " حساب‌های کاربری",
+    "text1": "خروج از حساب",
+    "payMent": {
+        "text": "مالی",
+        "pay": "پرداخت ها"
+    },
+    "security": {
+        "security": "امنیت",
+        "SecuritySettings": "تنظیمات امنیتی"
+    },
+    "textGender1": "اقا",
+    "textGender2": "خانم",
+    "PanelNavigates": {
+        "dashboard": "داشبرد",
+        "myCourses": "دوره من",
+        "MyReservation": "رزرو من",
+        "InterestOfTheCourse": "علاقه‌مندی دوره",
+        "ArticlesInterest": "علاقه‌مندی مقالات",
+        "profile": "پروفایل",
+        "tickets": "تیکت های من",
+        "MyHomework": "تکالیف من",
+        "myEvents": "رویداد های من"
+    },
+    "modal": {
+        "question": "آیا از خروج خود مطمئن هستید؟",
+        "note": "در صورت خروج از حساب از این صفحه به صفحه لندینگ منتقل میشوید و نیاز دارید که دوباره لاگین کنید",
+        "buttonsNote": "خروج از حساب"
+    },
+    "notFound": {
+        "title":"ما صفحه‌ای که دنبالش هستی رو نتونستیم پیدا کنیم!",
+        "textButton": "صغحه اصلی"
+    },
+    "pageGuide": "راهنمای صفحه"
+}

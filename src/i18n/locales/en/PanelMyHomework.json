@@ -1,0 +1,39 @@
+{
+    "textTop": "My homework",
+    "empty": "No homework to show",
+    "top": {
+        "text1": "Search homework"
+    },
+    "content": {
+        "text1": "Title",
+        "text2": "Description",
+        "text3": "Group",
+        "text4": "Date"
+    },
+    "toast": {
+        "success": "Your homework was submitted and the file uploaded",
+        "error": "Failed to submit homework: "
+    },
+    "loadingError": {
+        "text1": "Failed to load data"
+    },
+    "detail": {
+        "title": "Homework title",
+        "description": "Homework description",
+        "group": "Group name",
+        "date": "Homework date"
+    },
+    "upload": {
+        "title": "Send homework file",
+        "ready": "Ready to send",
+        "submit": "Submit",
+        "submitting": "Sending..."
+    },
+    "tour": {
+        "intro": "This section lists the homework assigned for your courses. At the top you can search for a specific assignment, and below it you'll find the table of your homework.",
+        "search": "Type the homework title here and press Enter or click the blue search button to show only matching homework. To go back to the full list, clear the box and search again.",
+        "list": "For each assignment you can see its title, description, group name and date. Homework is sorted from the newest date to the oldest. At the end of each row there are two icons, which I'll explain in the next step.",
+        "actions": "The eye icon shows the full details of the assignment: title, description, group and date. The check icon opens the homework submission window: use the + button to choose your file, and once it says \"Ready to send\", click \"Submit\" to send your file to the instructor.",
+        "pagination": "Each page shows 5 assignments. If you have more than that, use the page numbers or the arrows next to them to move between pages."
+    }
+}

@@ -1,0 +1,77 @@
+{
+    "textSmall": "Ticket",
+    "textError": "Something went wrong",
+    "textButton": "Details",
+    "textButton1": "View details",
+    "textNotFound": "Ticket not found",
+    "textBack": "Cancel",
+    "button": {
+        "textTry": "Try again",
+        "textClose1": "Closed",
+        "textClose2": "Close",
+        "text": "Feedback",
+        "text": "Feedback",
+        "textAdd": "Add feedback"
+    }, 
+    "toast": {
+        "success": "The ticket has been closed",
+        "success1": "Your comment has been registered",
+        "success2": "The new database has been created successfully",
+        "error": "Please fill in all fields"
+    },
+    "supporterId": {
+        "text1": "Reviewing",
+        "text2": "Awaiting approval",
+        "text3": "This ticket is not supported"
+    },
+    "card": {
+        "text1": "List of tickets",
+        "text2": "View",
+        "text3": "Ticket",
+        "text4": "Add Ticket"
+    },
+    "search": {
+        "text1": "Search",
+        "text2": "Ticket Name..."
+    },
+    "thead": {
+        "text1": "Ticket Name",
+        "text2": "Support ID",
+        "text3": "Status",
+        "text4": "Last Update",
+        "text5": "Action"
+    },
+
+    "text": "Did your issue get resolved?",
+    "overview": {
+        "required": "Feedback text is required"
+    },
+    "modal": {
+        "textHeader": "Add Comment",
+        "text": "Create",
+        "text1": "Comment",
+        "placeholder": "Enter your comment",
+        "textHeader1": "Add Base",
+        "text2": "Issue Title",
+        "placeholder1": "Enter Issue Title",
+        "text3":  "description",
+        "placeholder2": "Enter description"
+    },
+    "score": {
+        "text": "Rate",
+        "text1": "Write feedback"
+    },
+    "problem": {
+        "required": "Problem title is required"
+    },
+    "describe": {
+        "required": "Description is required"
+    },
+    "text1": "You do not have access to this page",
+    "text2": "Support",
+    "text3": "You currently have no messages",
+    "input": {
+        "text1": "This ticket is closed",
+        "text2": "Enter your message"
+    }
+}

@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --text-NightMode:#ede6e6;
+  --bg-NightMode: #29292a;
+  --color-primary: #3772FF;
+  --color-primary2: #427EFC;
+  --color-primary-soft: #3772FF3B;
+  --color-primary-hard: #282568;
+  --color-primary-hard2: #5751E1;
+  --color-background: #FEFDFF;
+  --color-background2: #EFEFEF;
+  --color-background3: #F0F0F0;
+  --color-surface: #F4F4F4;
+  --color-field: #F2F2F2;
+  --color-danger: #FF5454;
+  --color-danger2: #b72a2a;
+  --color-heading: #272727;
+  --color-body: #787878;
+  --color-body2: #9f9f9f;
+  --color-body3: #D9D9D9;
+  --color-PartCard: #5A7EFF;
+  --color-PartCard2: #DE59FF;
+  --color-boxCard: #FF9090;
+  --color-Footer: #E4E4E4;
+  --color-squareFooter: #D9D9D9;
+  --color-squareFooter2: #C5C5C5;
+  --color-Pagination: #EFEFEF;
+  --color-starHeader: #3772FF9C;
+  --color-liveBox: #FFD1CB;
+  --color-teacherCircle: #D9D9D9;
+  --color-scoreStar: #E5EA19;
+  --color-Box: #90EBFF;
+  --color-done: #2CDA5D; 
+  --color-done2: #17C964;
+  --color-boxDetails: #4DBFFF;
+  --color-accountStatus: #FFC619;
+  --color-confirmation: #17C96433;
+  --color-notConfirmed: #F3126033;
+  --color-boxHeaderAccount: #2A67F9;
+  --color-primaryCircle: #91FFAD;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+#nprogress { transform: scaleX(-1); }
+#nprogress .bar { background: var(--color-primary); height: 3px; z-index: 9999; }
+#nprogress .peg { box-shadow: 0 0 10px var(--color-primary), 0 0 5px var(--color-primary); }
+
+.dark .react-loading-skeleton {
+  --base-color: #29292a;
+  --highlight-color: #3a3a3c;
+}

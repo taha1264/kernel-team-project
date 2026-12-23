@@ -1,0 +1,51 @@
+{
+  "notFound": "Title not found",
+  "header": {
+    "students": "students",
+    "start": "(Starts)",
+    "end": "(Ends)",
+    "startDate": "Start date",
+    "endDate": "End date",
+    "views": "views",
+    "reserved": "Reserved",
+    "reserve": "Reserve course",
+    "save": "Save",
+    "likeTitle": "Likes: {{count}}",
+    "dislikeTitle": "Dislikes: {{count}}"
+  },
+  "toast": {
+    "loading": "Loading...",
+    "problem": "A problem occurred",
+    "likeAdded": "You liked this course",
+    "likeRemoved": "Your like was removed",
+    "dislikeAdded": "Your feedback was recorded",
+    "dislikeRemoved": "Your dislike was removed",
+    "favoriteAdded": "Added to your favorites",
+    "favoriteRemoved": "This course was removed from your favorites",
+    "profileIncomplete": "You need to complete at least 80% of your profile to do this"
+  },
+  "modal": {
+    "success": "The course was added to your reservations",
+    "myReserve": "My reservations",
+    "myCourse": "My courses",
+    "note": "After the admin approves it, the course will be added to <link>My courses</link>.",
+    "reserveList": "My reservations list",
+    "ok": "OK"
+  },
+  "content": {
+    "rateSuccess": "Your rating was submitted successfully",
+    "ratePending": "Submitting your rating",
+    "averageRate": "Average rating",
+    "rateIt": "Rate this course"
+  },
+  "comments": {
+    "title": "Comments",
+    "yourComment": "Your comment",
+    "showMore": "Show more",
+    "showLess": "Show less",
+    "submitFailed": "Failed to submit the comment"
+  },
+  "other": {
+    "title": "Our most popular courses"
+  }
+}

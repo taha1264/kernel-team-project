@@ -1,0 +1,36 @@
+{
+    "textInfo": "Unnamed",
+    "textActive": "Active",
+    "back": "Back",
+    "phoneOrGmail": "Email or phone number is required",
+    "password": "Password is required",
+    "field1": {
+        "text1": "Mobile number or email",
+        "holder": "Enter the account's mobile number or email"
+    },
+    "field2": {
+        "text1": "Password",
+        "holder": "Enter the account's password"
+    },
+    "text1": "Password is required",
+    "toast": {
+        "success": "Account activated",
+        "success1": "Account removed successfully",
+        "success2": "Account added successfully",
+        "error": "Something went wrong"
+    },
+    "header": {
+        "text1": "Add existing account",
+        "text2": "Your accounts"
+    },
+    "accounts": {
+        "error1": "Something went wrong",
+        "error2": "You haven't added any accounts yet"
+    },
+    "buttons": {
+        "text1": "Add new account",
+        "text2": "Add an existing account",
+        "text3": "Adding...",
+        "text4": "Add account"
+    }
+}

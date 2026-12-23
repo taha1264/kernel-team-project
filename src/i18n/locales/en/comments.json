@@ -1,0 +1,25 @@
+{
+  "loading": "Loading...",
+  "genericError": "Something went wrong",
+  "problem": "A problem occurred",
+  "voteSaved": "Your vote was saved",
+  "voteDeleted": "Your vote was removed",
+  "awaitingApproval": "Your comment is awaiting approval",
+  "alreadyVoted": "You have already voted on this comment",
+  "unknownUser": "Unknown user",
+  "like": "Like",
+  "dislike": "Dislike",
+  "reply": "Reply",
+  "closeReply": "Close",
+  "titlePlaceholder": "Enter a title for your comment",
+  "bodyPlaceholder": "Write your comment",
+  "submit": "Submit comment",
+  "validation": {
+    "titleRequired": "A title is required",
+    "titleMin": "Give it a bit more effort",
+    "titleMax": "Don't write a novel, please",
+    "bodyRequired": "If you don't want to comment, don't waste our time",
+    "bodyMin": "Don't tire yourself out",
+    "bodyMax": "What's going on?"
+  }
+}

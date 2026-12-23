@@ -1,0 +1,23 @@
+{
+    "textTop": "My Course",
+    "top": {
+        "text1": "Search for Course",
+        "text2": "Date"
+    },
+    "content": {
+        "text1": "Course Name",
+        "text2": "Course Instructor",
+        "text3": "Course Start",
+        "text4": "Course Price",
+        "text5": "Paid Price"
+    },
+    "loadingError": {
+        "text1": "Something went wrong",
+        "text2": "You don't have a course yet"
+    },
+    "toast": {
+        "success": "Payment completed",
+        "error": "Something went wrong",
+        "text": "Loading"
+    }
+}

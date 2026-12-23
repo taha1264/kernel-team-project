@@ -1,0 +1,54 @@
+{
+    "dashboard": {
+        "header": "Welcome to the student panel! From here you get quick access to the panel's features: switching between light and dark mode, going to the site's home page, viewing notifications, and turning on the page guide for the different sections of the panel. Your account info, including your profile picture, name and role, is shown on the other side of the header.",
+        "notice": "This is what I meant by notifications, just in case it wasn't clear.",
+        "tourBtn": "And this is the button that turns on the guide.",
+        "navigates": "From here you can move between the different sections of the panel and reach the features you need. The sections are grouped into categories such as General, Financial and Security. You can also manage your accounts or log out.",
+        "progress": "This section shows how complete your profile information is. To use many features of the site, such as reserving courses, posting comments, liking courses and other interactive features, you need to bring your profile completion to at least 80%. We recommend completing your profile so you can use everything the site offers.",
+        "editProgress": "Clicking this pencil icon takes you straight to the profile editing page, where you can complete or edit your account information to raise your profile completion percentage.",
+        "comments": "Here you can see all the comments you've posted on courses and articles, along with the replies to them and the number of likes each one received.",
+        "moreComments": "Clicking this button shows your comments section in full screen, so you can see the complete list of comments you've posted on courses and articles, along with their replies and like counts.",
+        "courses": "Here you can see the latest courses on the site as a list. To see a course's details, click the eye icon at the end of its row to go to that course's page.",
+        "moreCourses": "Clicking this button shows the course list in full screen so you can access all available courses. You can also search and filter the courses to find the one you want."
+    },
+    "myCourses": {
+        "page": "In this section you can see the list of courses you've purchased, with search and a date filter.",
+        "list": "In this list you can see the courses you've purchased. From it you can check the payment status and open the details page of each course."
+    },
+    "myReserves": {
+        "page": "In this section you can see the list of courses you've reserved, with search and a date filter, and you can also sort them by approved or not approved.",
+        "list": "In this list you can see the courses you've reserved. From it you can see whether the admin has approved each reservation. By clicking the money icon you can pay for the course (if the admin has approved it), and by clicking the trash icon you can remove that course from your reservations."
+    },
+    "favCourses": {
+        "page": "In this section you can see the list of courses you've added to your favorites, with search and a date filter.",
+        "list": "In this list you can see the courses you've added to your favorites. Besides each course's details, you can remove it from the list or even reserve it, and you can open the course's details page by clicking the eye icon."
+    },
+    "favNews": {
+        "page": "In this section you can see the list of articles you've added to your favorites, with search and a date filter.",
+        "list": "In this list you can see the articles you've added to your favorites. Besides each article's details, you can remove it from the list, and you can open the article's details page by clicking the eye icon."
+    },
+    "security": {
+        "page": "And finally (we're done!), on this page you can make some changes to your account's security settings.",
+        "changePass": "You can change your password with these fields. Just enter your current password, then the new password you want.",
+        "twoStep": "This section is for adding two-step login to your account for extra security. To enable it, just enter your email, a Telegram account link, and finally tick the checkbox saying you want to enable two-step login."
+    },
+    "tickets": {
+        "page": "In this section you can see the list of tickets you've submitted, along with search and the other parts I'll explain next.",
+        "addBtn": "Clicking this button lets you add a ticket to your list so the admins can see it and find out about the problem you ran into.",
+        "list": "Here's the list of your tickets. Besides seeing whether support has accepted your ticket, you have a few more options: for example, clicking the eye icon opens the chat page for that ticket, and if support has accepted your ticket you can chat with them. Other options include closing the ticket and, after closing it, rating your experience with that ticket."
+    },
+    "profile": {
+        "info": "On this page you can view or complete the information about your account and your personal details.",
+        "pic": "Here you can see the picture you've chosen for your account.",
+        "addPic": "If you haven't chosen or uploaded a picture for your account yet, you can click this button to go to the page for uploading a profile picture.",
+        "important": "Important information about your account is shown here.",
+        "navigates": "These are links for moving between the different sections of this page. Although, as you complete each section, you're moved to the next one automatically.",
+        "editProfile": "This link is for the section we're in right now. As you can see, there are fields here, and by filling them in you can get access to more parts of the site.",
+        "process": "We have the same chart here that we had on the dashboard page, so you can see your progress in completing your account information at any time.",
+        "editPic": "Clicking this link takes you to the section for uploading and choosing a picture for your account, and you can also delete pictures there.",
+        "locationIncomplete": "(You can't access this section until you add your birth date to your account information.) After clicking this link you enter the location section, where you can click the button at the end of the map on the right side to find and enter your current location. (You can also choose a location manually.)",
+        "linksIncomplete": "In the last section of completing your account information, you need to enter your Telegram and LinkedIn account links. Just note that the address must start with (https://). (You can't access this section until you add your birth date to your account information.)",
+        "locationComplete": "After clicking this link you enter the location section, where you can click the button at the end of the map on the right side to find and enter your current location. (You can also choose a location manually.)",
+        "linksComplete": "In the last section of completing your account information, you need to enter your Telegram and LinkedIn account links. Just note that the address must start with (https://)."
+    }
+}

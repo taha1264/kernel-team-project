@@ -1,0 +1,73 @@
+{
+    "textProgress": "Account information status",
+    "textButton": "Apply changes",
+    "textButton1": "Select",
+    "textGender1": "Mr",
+    "textGender2": "Mrs",
+    "toast": {
+        "loading": "Loading",
+        "success": "Photo deleted successfully",
+        "success1": "Photo added successfully",
+        "success2": "Your profile photo was changed successfully",
+        "success3": "Your information was updated successfully",
+        "error": "Something went wrong",
+        "error1": "Photo selection failed"
+    },
+    "firstName": {
+        "required": "Entering your first name is required",
+        "min": "Put in a little more effort",
+        "max": "Don't write a whole scroll, come on"
+    },
+    "lastName": {
+        "required": "Entering your last name is required",
+        "min": "Don't tire yourself out",
+        "max": "What's going on?"
+    },
+    "aboutMe": {
+        "max": "You're not going to give up, are you?"
+    },
+    "idNumber": {
+        "max": "How many digits is your national ID, anyway?"
+    },
+    "birthday": {
+        "required": "Entering your date of birth is required"
+    },
+    "myLocation": {
+        "max": "What are you doing to yourself?"
+    },
+    "fieldFirstName": {
+        "label": "First name",
+        "holder": "Enter your first name"
+    },
+    "fieldLastName": {
+        "label": "Last name",
+        "holder": "Enter your last name"
+    },
+    "fieldAboutMe": {
+        "label": "About me",
+        "holder": "Enter a short text about yourself"
+    },
+    "fieldPhone": {
+        "label": "Mobile number",
+        "holder": "Enter your mobile number"
+    },
+    "fieldUserId": {
+        "label": "National ID",
+        "holder": "Enter your national ID"
+    },
+    "fieldBirthday": {
+        "label": "Date of birth",
+        "holder": "Enter your date of birth"
+    },
+    "fieldGender": {
+        "label": "Gender"
+    },
+    "fieldEmail": {
+        "label": "Email",
+        "holder": "Enter your email"
+    },
+    "fieldLocation": {
+        "label": "Residential address",
+        "holder": "Enter your residential address"
+    }
+}

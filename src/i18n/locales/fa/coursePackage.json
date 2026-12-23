@@ -1,0 +1,7 @@
+{
+  "live": "درحال برگزاری",
+  "start": "(شروع)",
+  "students_one": "{{count}} دانشجو",
+  "students_other": "{{count}} دانشجو",
+  "currency": "تومان"
+}

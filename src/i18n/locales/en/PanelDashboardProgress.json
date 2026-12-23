@@ -1,0 +1,9 @@
+{
+    "text1": "Account Information Status",
+    "progress": {
+        "text1": "Your profile is complete :)",
+        "text2": "You have completed more than ",
+        "text3": "of your profile",
+        "text4": "You must complete at least 80% of your profile to participate in courses."
+    }
+}

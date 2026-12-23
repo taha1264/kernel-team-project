@@ -1,0 +1,30 @@
+{
+  "header": {
+    "date": "Date",
+    "views": "Views",
+    "publisher": "Published by",
+    "save": "Save",
+    "likeTitle": "Likes: {{count}}",
+    "dislikeTitle": "Dislikes: {{count}}"
+  },
+  "toast": {
+    "favoriteAdded": "Added to your favorites",
+    "favoriteRemoved": "This article was removed from your favorites",
+    "likeAdded": "You liked this article",
+    "likeRemoved": "Your like was removed",
+    "dislikeAdded": "Your feedback was recorded",
+    "profileIncomplete": "You need to complete at least 80% of your profile to do this"
+  },
+  "content": {
+    "rateSuccess": "Your rating was submitted successfully",
+    "ratePending": "Submitting your rating",
+    "averageRate": "Average rating",
+    "rateIt": "Rate this article"
+  },
+  "comments": {
+    "title": "Comments",
+    "yourComment": "Your comment",
+    "showMore": "Show more",
+    "showLess": "Show less"
+  }
+}

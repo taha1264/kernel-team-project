@@ -1,0 +1,43 @@
+{
+  "header": {
+    "title": "Learn more about us",
+    "subtitle": "Empowering students to reach their full potential and take on challenges",
+    "cta": "Start learning"
+  },
+  "journey": {
+    "title": "How we start the journey",
+    "subtitle": "Begin your learning journey today and add to your knowledge and experience every day!",
+    "experts": {
+      "title": "Learn with experts",
+      "desc": "Learn with experts and benefit from their experience."
+    },
+    "anything": {
+      "title": "Learn anything",
+      "desc": "Learn anything and open new horizons for yourself."
+    },
+    "certificate": {
+      "title": "Get an online certificate",
+      "desc": "Get an online certificate and complete your credentials with verified skills."
+    },
+    "email": {
+      "title": "Email marketing",
+      "desc": "Email marketing is an effective tool for reaching customers and increasing sales."
+    }
+  },
+  "skills": {
+    "title": "What we offer",
+    "subtitle": "Learn new skills when and where you like",
+    "teachers": {
+      "title": "Expert teachers",
+      "desc": "Expert teachers use their knowledge and experience to give students effective guidance."
+    },
+    "courses": {
+      "title": "Effective courses",
+      "desc": "Effective courses significantly improve learners' abilities."
+    },
+    "license": {
+      "title": "Get a certificate",
+      "desc": "A certificate shows a person's ability and expertise in a specific field."
+    }
+  }
+}

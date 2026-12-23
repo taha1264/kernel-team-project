@@ -1,0 +1,29 @@
+{
+    "titleYup": {
+        "required": "Entering a title is required",
+        "min": "Take the trouble to do it",
+        "max": "Don't write that again"
+    },
+"describeYup": {
+"required": "If you don't want to comment, don't waste our time",
+"min": "Don't be lazy",
+"max": "What's up"
+},
+"toast": {
+"success": "Your comment is awaiting approval",
+"error": "Something went wrong",
+"replyError": "Please comment before replying"
+},
+"commentModal": {
+"titleText": "Your comments",
+"text1": "Courses",
+"text2": "News and articles",
+"button1": "Close",
+"button2": "Reply",
+"textReply": "Replying to:"
+},
+"fieldCommentModal": {
+"fieldText1": "Enter the title of your comment",
+"fieldText2": "Enter your comment text"
+}
+}

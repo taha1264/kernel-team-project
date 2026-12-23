@@ -1,0 +1,20 @@
+{
+  "header": {
+    "title": "Send us a message",
+    "subtitle": "Need help? We're here! Fill out the form below and we'll get back to you shortly"
+  },
+  "info": {
+    "address": "Sari, Darya Road, next to Donyaye Arezoo, Sepehr Building, 2nd floor"
+  },
+  "form": {
+    "messageLabel": "Send us a message",
+    "messagePlaceholder": "Your email address will not be published. Required fields are marked *",
+    "nameLabel": "Name",
+    "namePlaceholder": "Enter your name",
+    "emailLabel": "Email",
+    "emailPlaceholder": "Enter your email",
+    "phoneLabel": "Phone number",
+    "phonePlaceholder": "Enter your phone number",
+    "submit": "Send"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Compare Courses",
+  "feature": "Feature",
+  "back": "Back to courses",
+  "selectOneMore": "Pick one more course to compare",
+  "error": "Something went wrong while loading the courses",
+  "technologies": "Course Technologies",
+  "noTechnologies": "Nothing found!",
+  "addToCompare": "Compare with other courses",
+  "selectCourse": "Select course",
+  "remove": "Remove from comparison",
+  "maxReached": "You can compare up to {{count}} courses",
+  "emptyHint": "Select a course to start comparing",
+  "specs": "Specifications",
+  "description": "Description",
+  "select": {
+    "title": "Select a course to compare",
+    "search": "Search course name...",
+    "add": "Add",
+    "added": "Added",
+    "noResults": "No courses found",
+    "error": "Something went wrong while loading the course list",
+    "close": "Close",
+    "prev": "Previous",
+    "next": "Next",
+    "page": "Page {{page}} of {{total}}"
+  },
+  "rows": {
+    "teacher": "Teacher",
+    "price": "Price",
+    "level": "Level",
+    "status": "Status",
+    "capacity": "Capacity",
+    "students": "Students",
+    "rate": "Rate",
+    "like": "Likes",
+    "dislike": "Dislikes",
+    "start": "Start",
+    "end": "End",
+    "technologies": "Course Technologies"
+  }
+}

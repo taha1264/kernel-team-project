@@ -1,0 +1,51 @@
+{
+  "notFound": "متن پیدا نشد",
+  "header": {
+    "students": "دانشجو",
+    "start": "(شروع)",
+    "end": "(پایان)",
+    "startDate": "تاریخ شروع",
+    "endDate": "تاریخ پایان",
+    "views": "بازدید",
+    "reserved": "رزرو شده",
+    "reserve": "رزرو دوره",
+    "save": "ذخیره",
+    "likeTitle": "لایک: {{count}}",
+    "dislikeTitle": "دیسلایک: {{count}}"
+  },
+  "toast": {
+    "loading": "در حال بارگذاری...",
+    "problem": "مشکلی پیش آمده",
+    "likeAdded": "دوره را پسندیدی",
+    "likeRemoved": "لایک شما حذف شد",
+    "dislikeAdded": "نظرت ثبت شد",
+    "dislikeRemoved": "دیسلایک شما حذف شد",
+    "favoriteAdded": "به علاقه‌مندی‌ها اضافه شد",
+    "favoriteRemoved": "این دوره از لیست علاقه‌مندی‌های شما حذف شد",
+    "profileIncomplete": "برای انجام این کار باید حداقل ۸۰٪ پروفایل خود را تکمیل کنید"
+  },
+  "modal": {
+    "success": "دوره با موفقیت به لیست رزرو های شما اضافه شد",
+    "myReserve": "رزرو من",
+    "myCourse": "دوره من",
+    "note": "بعد از تایید ادمین مربوط دوره شما به <link>دوره من</link> اضافه خواهد شد",
+    "reserveList": "لیست رزرو های من",
+    "ok": "باشه"
+  },
+  "content": {
+    "rateSuccess": "امتیاز شما با موفقیت ثبت شد",
+    "ratePending": "در حال ثبت امتیاز شما",
+    "averageRate": "میانگین امتیاز",
+    "rateIt": "امتیاز بدید"
+  },
+  "comments": {
+    "title": "نظرات",
+    "yourComment": "نظر شما",
+    "showMore": "نمایش بیشتر",
+    "showLess": "نمایش کمتر",
+    "submitFailed": "ثبت نظر انجام نشد"
+  },
+  "other": {
+    "title": "محبوب ترین دوره های ما"
+  }
+}

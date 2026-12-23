@@ -1,0 +1,1 @@
+export const gridCols = "lg:grid lg:grid-cols-[5rem_1fr_1fr_1fr_1fr_8rem_6rem] lg:items-center lg:gap-2"

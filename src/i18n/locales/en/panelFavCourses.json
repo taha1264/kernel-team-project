@@ -1,0 +1,17 @@
+{
+    "textTop": "Course Interests",
+    "top": {
+        "text1": "Search for a course",
+        "text2": "Date"
+    },
+    "content": {
+        "text1": "Course Name",
+        "text2": "Course Instructor",
+        "text3": "Course Start",
+        "text4": "Course Price"
+    },
+    "loadingError": {
+        "text1": "There was a problem",
+        "text2": "You have not added a course to your interests yet"
+    }
+}

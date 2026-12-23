@@ -1,0 +1,23 @@
+{
+    "textTop": "My Reservation",
+    "top": {
+        "text1": "Search Course",
+        "text2": "Date",
+        "text3": "Schedule"
+    },
+    "button": {
+        "text1": "Approved",
+        "text2": "Waiting for admin",
+        "text3": "✕ Delete"
+    },
+    "content": {
+        "text1": "Course Name",
+        "text2": "Course Instructor",
+        "text3": "Course Start",
+        "text4": "Course Price",
+        "text5": "Registration Status"
+    },
+    "loadingError": {
+        "text1": "Something went wrong"
+    }
+}

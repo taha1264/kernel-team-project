@@ -1,0 +1,12 @@
+{
+  "title": "Notifications",
+  "unseen": "{{count}} unread",
+  "empty": "You have no notifications yet",
+  "error": "Something went wrong",
+  "joinMeet": "Join class",
+  "toast": {
+    "unseenError": "Failed to load notifications",
+    "listError": "Failed to load the notifications list",
+    "seeError": "Something went wrong "
+  }
+}

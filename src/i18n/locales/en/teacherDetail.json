@@ -1,0 +1,17 @@
+{
+  "biography": {
+    "title": "Biography",
+    "empty": "No biography has been added for this teacher"
+  },
+  "info": {
+    "courseCount": "Courses",
+    "experience": "Experience",
+    "favoriteLanguage": "Favorite language",
+    "socials": "Social media"
+  },
+  "courses": {
+    "title": "Teacher's courses",
+    "empty": "This teacher doesn't have any courses yet",
+    "error": "Failed to load the teacher's courses"
+  }
+}
