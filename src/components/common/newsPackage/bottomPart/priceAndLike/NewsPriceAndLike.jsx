@@ -1,8 +1,8 @@
 import { Link } from "react-router-dom"
-import likeIcon from "../../../../../assets/icons/newsdetail/like-svgrepo-com(3).svg"
-import likeIconActive from "../../../../../assets/icons/newsdetail/like-svgrepo-comActive.svg"
-import dislikeIcon from "../../../../../assets/icons/newsdetail/dislike-svgrepo-com(1).svg"
-import dislikeIconActive from "../../../../../assets/icons/newsdetail/dislike-svgrepo-comActive.svg"
+import likeIcon from "../../../../../assets/icons/newsDetail/like-svgrepo-com(3).svg"
+import likeIconActive from "../../../../../assets/icons/newsDetail/like-svgrepo-comActive.svg"
+import dislikeIcon from "../../../../../assets/icons/newsDetail/dislike-svgrepo-com(1).svg"
+import dislikeIconActive from "../../../../../assets/icons/newsDetail/dislike-svgrepo-comActive.svg"
 import { useTranslation } from "react-i18next"
 
 const NewsPriceAndLike = ({id , like , dislike , userIsLiked , currentUserDissLike , coursesStyleType}) => {

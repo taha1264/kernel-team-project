@@ -80,7 +80,7 @@ const PanelMyReserveRow = ({reserve}) => {
 
     const handlePaymentBtn = () => {
         const paymentData = {
-            callbackUrl: "http://localhost:5173/panel/myCourses"
+            callbackUrl: `${window.location.origin}/panel/myCourses`
         }
 
         coursePaymentStepOne?.mutate(paymentData)

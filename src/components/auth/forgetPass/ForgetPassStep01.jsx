@@ -58,7 +58,7 @@ const ForgetPassStep01 = () => {
         buttonText:t("auth.forgetPass.step01.submit"),
         onSubmit: (values) => mutate({
             email: values.gmail,
-            baseUrl: "https://localhost:5173/resetpassword",
+            baseUrl: `${window.location.origin}/resetpassword`,
         }),
             isPending: isPending,
         errorMessage: errorMessage,

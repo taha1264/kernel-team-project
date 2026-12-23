@@ -1,7 +1,7 @@
 import axios from "axios";
 import { getItem } from "../../hooks/local-storage";
 
-const API_URL = "http://localhost:3001";
+const API_URL = import.meta.env.VITE_AI_URL || "http://localhost:3001";
 
 export const createLiveSession = async ({
   messageHistory,

@@ -33,7 +33,7 @@ import { PanelFavNewsPage } from "../../pages/panel/myFavNews/PanelFavNewsPage";
 import { PanelSecurityPage } from "../../pages/panel/security/PanelSecurityPage";
 import { AboutUsPage } from "../../pages/aboutUs/AboutUsPage";
 import { ContactUsPage } from "../../pages/contactUs/ContactUsPage";
-// import { MyCoursePage } from "../../pages/panel/MyCourse/MyCoursePage";
+// import { MyCoursePage } from "../../pages/panel/myCourse/MyCoursePage";
 import {MyCoursePage} from "../../pages/panel/myCourse/MyCoursePage"
 import { MyReserveCoursesPage } from "../../pages/panel/myReserveCourses/myReserveCoursesPage";
 import { TeachersPage } from "../../pages/teachers/TeachersPage";

@@ -4,7 +4,7 @@ html, body, #root {
 
 @font-face {
   font-family: "BYekan" ;
-  src: url("../font/IRANYekanX(Pro)/NonEnglish/IRANYekanXNoEn-Medium.ttf")
+  src: url("../Font/IRANYekanX(Pro)/NonEnglish/IRANYekanXNoEn-Medium.ttf")
   format(truetype);
   font-style: normal;
 }

@@ -4,7 +4,7 @@ import { Fragment, useCallback, useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import masterIcon from "../../../../assets/icons/news/quill-write-02-stroke-rounded 1.svg";
 
-import calenderIcon from "../../../../assets/icons/newsdetail/calendar-03-stroke-rounded 1.svg";
+import calenderIcon from "../../../../assets/icons/newsDetail/calendar-03-stroke-rounded 1.svg";
 import student from "../../../../assets/icons/courseDetail/students-stroke-rounded 1.svg";
 import defaultCourseImage from "../../../../assets/pictures/home/images.jpg";
 
