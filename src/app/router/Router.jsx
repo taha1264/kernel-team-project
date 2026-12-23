@@ -4,7 +4,7 @@ import {
   Outlet,
   useLocation,
 } from "react-router-dom";
-import { getItem } from "../../hooks/local-storage/Index";
+import { getItem } from "../../hooks/local-storage";
 import { RootLayout } from "../../components/RootLayout";
 import { LoginPage } from "../../pages/auth/login/LoginPage";
 import { HomePage } from "../../pages/home/HomePage";
