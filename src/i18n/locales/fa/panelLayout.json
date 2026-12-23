@@ -25,7 +25,8 @@
         "profile": "پروفایل",
         "tickets": "تیکت های من",
         "MyHomework": "تکالیف من",
-        "myEvents": "رویداد های من"
+        "myEvents": "رویداد های من",
+        "myClassrooms": "کلاس های من"
     },
     "modal": {
         "question": "آیا از خروج خود مطمئن هستید؟",

@@ -1,6 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
-import { PersianCalendar } from "persian-calendar-suite";
+import { AppCalendar } from "../../common/calendar/AppCalendar";
 import { Loading } from "../../common/loading/Loading";
 import { getMySchedual } from "../../../services/api/get-data/GetMySchedual";
 
@@ -17,7 +17,7 @@ const MyClassrooms = () => {
 
     return {
       id: classroom?.id,
-      title: "کلاس بی نام",
+      title: i18n.resolvedLanguage === "fa" ? "کلاس بی نام" : "Unnamed class",
       date: start.toLocaleDateString("en-CA", {
         timeZone: "Asia/Tehran",
       }),
@@ -34,7 +34,7 @@ const MyClassrooms = () => {
       dir={i18n.dir()}
     >
       <div className="my-classrooms w-full lg:p-4">
-        <div className="text-3xl"> کلاس های من </div>
+        <div className="text-3xl">{t("panelLayout.PanelNavigates.myClassrooms")}</div>
 
         <div className="w-full bg-white dark:bg-gray-900 rounded-2xl p-3 lg:p-4 mt-5">
 
@@ -50,10 +50,8 @@ const MyClassrooms = () => {
                 {t("PanelMyEvents.empty")}
               </p>
             ) : (
-              <PersianCalendar
+              <AppCalendar
                 events={calenderClassrooms ?? []}
-                initialView="month"
-                editable={false}
                 onEventClick={(classroom) => {
                   console.log(`/classrooms/${classroom.id}`);
                 }}

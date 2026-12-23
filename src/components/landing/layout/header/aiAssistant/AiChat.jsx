@@ -1,4 +1,6 @@
 import { useMutation } from "@tanstack/react-query";
+import { useTranslation } from "react-i18next";
+import i18next from "i18next";
 import { sendMessageToAi } from "../../../../../services/ai";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
@@ -30,7 +32,7 @@ const runAiAction = async ({
 }) => {
   try {
     if (authRequiredActions.includes(name) && !token) {
-      throw new Error("ابتدا وارد حساب خود شوید");
+      throw new Error(i18next.t("aiChat.loginFirst"));
     }
 
     let result;
@@ -86,6 +88,7 @@ const runAiAction = async ({
 };
 
 const AiChat = ({ navHistoryRef }) => {
+  const { t, i18n } = useTranslation();
   const token = getItem("token");
   const location = useLocation();
 
@@ -741,8 +744,8 @@ const AiChat = ({ navHistoryRef }) => {
   if (!isOpen) {
     return (
       <button
-        title="چت با کیان"
-        className="fixed bottom-5 left-5 z-50 p-3 rounded-full bg-blue-500 text-white cursor-pointer shadow-lg"
+        title={t("aiChat.openChat")}
+        className={`fixed left-5 z-50 p-3 rounded-full bg-blue-500 text-white cursor-pointer shadow-lg ${location.pathname.startsWith("/panel") ? "bottom-20 lg:bottom-5" : "bottom-5"}`}
         onClick={() => setIsOpen(true)}
       >
         <Cpu size={22} />
@@ -751,12 +754,12 @@ const AiChat = ({ navHistoryRef }) => {
   }
   return (
     <div
-      className="m-5 bg-[#e0e0e0] rounded-2xl fixed top-0 z-50 min-h-120 max-h-120 overflow-y-auto shadow-lg w-100"
-      dir="rtl"
+      className="bg-[#e0e0e0] rounded-2xl fixed top-3 left-3 lg:top-5 lg:left-5 z-[60] h-[min(30rem,calc(100dvh-1.5rem))] overflow-y-auto shadow-lg w-[min(25rem,calc(100vw-1.5rem))]"
+      dir={i18n.dir()}
     >
       <p className="flex items-center justify-between gap-1 sticky top-0 bg-[#fefdffac] w-full p-2 rounded-b-2xl">
         <button
-          title="حذف تاریخچه"
+          title={t("aiChat.clearHistory")}
           disabled={messageHistory.length === 0 || isPending}
           className="
             cursor-pointer py-1 px-3
@@ -768,7 +771,7 @@ const AiChat = ({ navHistoryRef }) => {
           "
           onClick={handleDeleteHistory}
         >
-          حذف تاریخچه
+          {t("aiChat.clearHistory")}
           <Trash size={18} />
         </button>
 
@@ -783,7 +786,7 @@ const AiChat = ({ navHistoryRef }) => {
         "
           onClick={handleClose}
         >
-          بستن
+          {t("aiChat.close")}
           <X size={18} />
         </button>
       </p>
@@ -796,8 +799,8 @@ const AiChat = ({ navHistoryRef }) => {
               className={`
                 ${
                   item?.role === "user"
-                    ? "self-end text-left bg-(--color-primary)"
-                    : "self-start text-right bg-(--color-body2)"
+                    ? "self-end text-start bg-(--color-primary)"
+                    : "self-start text-start bg-(--color-body2)"
                 } 
                 max-w-60 min-w-60 p-3 rounded-2xl text-white
                 shadow flex flex-col
@@ -805,9 +808,9 @@ const AiChat = ({ navHistoryRef }) => {
               key={index}
             >
               <strong className="">
-                {item?.role === "user" ? "you" : "Kian"}
+                {item?.role === "user" ? t("aiChat.you") : t("aiChat.assistantName")}
               </strong>
-              {item?.content}
+              {item?.content === "درحال انجام درخواست شما" ? t("aiChat.working") : item?.content}
             </p>
           ))}
         </div>
@@ -815,10 +818,10 @@ const AiChat = ({ navHistoryRef }) => {
 
       <div className="flex items-start gap-1 sticky bottom-0 bg-[#fefdffac] w-full p-2 rounded-t-2xl">
         <textarea
-          className="p-2 bg-[#ccc] w-80 max-h-10 min-h-10 focus:max-h-30 focus:min-h-30 resize-none rounded-2xl transition-all"
+          className="p-2 bg-[#ccc] flex-1 min-w-0 max-h-10 min-h-10 focus:max-h-30 focus:min-h-30 resize-none rounded-2xl transition-all"
           value={message}
           onChange={(e) => setMessage(e.target.value)}
-          placeholder="AI..."
+          placeholder={t("aiChat.placeholder")}
           onKeyDown={(event) => {
             if (event.key === "Enter" && !event.shiftKey) {
               event.preventDefault();
@@ -827,14 +830,14 @@ const AiChat = ({ navHistoryRef }) => {
           }}
         />
 
-        <div className="flex flex-col justify-end items-end gap-1 text-white absolute left-2 bottom-2">
+        <div className="shrink-0 flex text-white">
           <button
             title={
               isVoiceChat
-                ? "بستن ویس چت"
+                ? t("aiChat.stopVoice")
                 : !message.trim()
-                  ? "شروع ویس چت"
-                  : "ارسال"
+                  ? t("aiChat.startVoice")
+                  : t("aiChat.send")
             }
             disabled={isPending || liveSession?.isPending}
             className="

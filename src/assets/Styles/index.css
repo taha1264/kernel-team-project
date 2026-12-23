@@ -51,3 +51,18 @@
   --base-color: #29292a;
   --highlight-color: #3a3a3c;
 }
+
+@media (max-width: 1023px) {
+  .your-comments > div:nth-child(2) { flex-direction: column; align-items: stretch; gap: 1.5rem; }
+  .your-comments > div:nth-child(2) > div { width: 100%; min-width: 0; padding-inline: 0; border: 0; }
+  .your-comments .ps-18 { padding-inline-start: 0.5rem; }
+}
+.your-comments .rounded-es-2xl { display: none; }
+.your-comments h3, .your-comments p { overflow-wrap: anywhere; }
+
+@media (max-width: 1023px) {
+  body:has(.panel-layout-header) button[title="چت با کیان"] { bottom: 5rem; }
+  div[dir="rtl"].fixed.w-100 { margin: 0; top: 0.75rem; left: 0.75rem; width: calc(100vw - 1.5rem); min-height: 0; height: min(30rem, calc(100dvh - 1.5rem)); z-index: 60; }
+  div[dir="rtl"].fixed.w-100 textarea { width: calc(100% - 3.5rem); }
+  .handle-notice-btn ~ .absolute { position: fixed; top: 5rem; left: 0.75rem; right: 0.75rem; width: auto; max-width: none; }
+}

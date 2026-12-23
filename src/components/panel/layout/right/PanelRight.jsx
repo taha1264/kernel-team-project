@@ -5,7 +5,7 @@ import myReserveIcon from "../../../../assets/icons/panel/time-setting-03-stroke
 import myCourseFavIcon from "../../../../assets/icons/panel/book-bookmark-02-stroke-rounded 1.svg";
 import myNewsFavIcon from "../../../../assets/icons/panel/file-bookmark-stroke-rounded 1.svg";
 import profileIcon from "../../../../assets/icons/panel/user-edit-01-stroke-rounded 1.svg";
-import paymentIcon from "../../../../assets/icons/panel/money-send-02-stroke-rounded 1.svg";
+// import paymentIcon from "../../../../assets/icons/panel/money-send-02-stroke-rounded 1.svg";
 import securityIcon from "../../../../assets/icons/panel/security-safe-svgrepo-com.svg";
 import userSettingIcon from "../../../../assets/icons/panel/user-settings-01-stroke-rounded 1.svg";
 import logoutIcon from "../../../../assets/icons/panel/logout-03-stroke-rounded 1.svg";
@@ -155,7 +155,7 @@ const PanelRight = () => {
               }
             >
               <Bookmark size={"20"} />
-              {t("کلاس های من")}
+              {t("panelLayout.PanelNavigates.myClassrooms")}
             </NavLink>
           </div>
         </div>

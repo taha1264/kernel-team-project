@@ -3,7 +3,7 @@ import { useQuery } from "@tanstack/react-query";
 import { useDispatch, useSelector } from "react-redux";
 import { useTranslation } from "react-i18next";
 import { getMyRegistrations } from "../../../services/api/get-data/GetEvents";
-import { PersianCalendar } from "persian-calendar-suite";
+import { AppCalendar } from "../../common/calendar/AppCalendar";
 import { Loading } from "../../common/loading/Loading";
 import {
   clearCurrentContent,
@@ -93,7 +93,7 @@ const MyEvents = () => {
       dir={i18n.dir()}
     >
       <div className="my-events w-full lg:p-4">
-        <div className="text-3xl"> رویداد های من </div>
+        <div className="text-3xl">{t("PanelMyEvents.textTop")}</div>
 
         <div className="w-full bg-white dark:bg-gray-900 rounded-2xl p-3 lg:p-4 mt-5">
 
@@ -140,10 +140,8 @@ const MyEvents = () => {
                 {t("PanelMyEvents.empty")}
               </p>
             ) : (
-              <PersianCalendar
+              <AppCalendar
                 events={calenderEvents ?? []}
-                initialView="month"
-                editable={false}
                 onEventClick={(event) => {
                   navigate(`/events/${event.id}`);
                 }}

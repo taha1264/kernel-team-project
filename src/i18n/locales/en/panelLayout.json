@@ -25,7 +25,8 @@
         "profile": "Profile",
         "tickets": "My tickets",
         "MyHomework": "My homework",
-        "myEvents": "My events"
+        "myEvents": "My events",
+        "myClassrooms": "My classes"
     },
     "modal": {
         "question": "Are you sure you want to log out?",

@@ -4,7 +4,7 @@ import homeRouteLogo from "../../../../../assets/icons/landingLayout/home-01-str
 import courseRouteLogo from "../../../../../assets/icons/landingLayout/book-02-stroke-rounded 1.svg"
 import newsRouteLogo from "../../../../../assets/icons/landingLayout/news-01-stroke-rounded 1.svg"
 import academyNameLogo from "../../../../../assets/icons/landingLayout/Untitled-1 3.svg"
-import contactUsRouteLogo from "../../../../../assets/icons/landingLayout/flip-phone-stroke-rounded 1.svg"
+import eventsRouteLogo from "../../../../../assets/icons/courses/calendar-03-stroke-rounded 1.svg"
 import instagramIcon from "../../../../../assets/icons/landingLayout/instagram-stroke-rounded 1.svg"
 import telegramIcon from "../../../../../assets/icons/landingLayout/telegram-stroke-rounded 1.svg"
 import { useState } from "react"
@@ -80,7 +80,6 @@ const HeaderHumber = ({isDark , setIsDark , academyLogo}) => {
                         {/* navigates */}
                         <div className="w-[90%] h-fit flex flex-col gap-2 mt-4 pb-3 border-b border-[#E4E4E4]">
 
-                            {/* home */}
                             <HeaderHumberNavigate
                                 icon={homeRouteLogo}
                                 navTo={"/"}
@@ -88,7 +87,6 @@ const HeaderHumber = ({isDark , setIsDark , academyLogo}) => {
                                 note={t("header.homeNote")}
                             />
 
-                            {/* courses */}
                             <HeaderHumberNavigate
                                 icon={courseRouteLogo}
                                 navTo={"/courses"}
@@ -96,7 +94,6 @@ const HeaderHumber = ({isDark , setIsDark , academyLogo}) => {
                                 note={t("header.coursesNote")}
                             />
 
-                            {/* news */}
                             <HeaderHumberNavigate
                                 icon={newsRouteLogo}
                                 navTo={"/news"}
@@ -104,11 +101,10 @@ const HeaderHumber = ({isDark , setIsDark , academyLogo}) => {
                                 note={t("header.newsNote")}
                             />
 
-                            {/* contact us */}
                             <HeaderHumberNavigate
-                                icon={contactUsRouteLogo}
-                                navTo={"/contactUs"}
-                                title={t("header.contactUs")}
+                                icon={eventsRouteLogo}
+                                navTo={"/events"}
+                                title={t("header.events")}
                                 note={""}
                             />
                         </div>
