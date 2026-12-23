@@ -2,7 +2,7 @@ import { useMutation } from "@tanstack/react-query";
 import { sendMessageToAi } from "../../../../../services/ai";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
-import { getItem } from "../../../../../hooks/local-storage";
+import { getItem } from "../../../../../hooks/local-storage/Index";
 import { Mic, Send, Trash, X, Cpu } from "react-feather";
 import { useSelector } from "react-redux";
 import { useActions } from "../../../../../hooks/aiActions/useActions";

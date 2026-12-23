@@ -1,6 +1,6 @@
 import * as Yup from "yup"
 import { useNavigate, useLocation } from "react-router-dom"
-import { setItem } from "../../../hooks/local-storage"
+import { setItem } from "../../../hooks/local-storage/Index"
 import { loginVerifyRequest } from "../../../services/api/post-data/Login"
 import { TwoStepVerification } from "../twoStepVerification/TwoStepVerification"
 import { useGSAP } from "@gsap/react";
