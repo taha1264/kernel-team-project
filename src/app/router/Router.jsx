@@ -4,7 +4,7 @@ import {
   Outlet,
   useLocation,
 } from "react-router-dom";
-import { getItem } from "../../hooks/local-storage";
+import { getItem } from "../../hooks/local-storage/Index";
 import { RootLayout } from "../../components/RootLayout";
 import { LoginPage } from "../../pages/auth/login/LoginPage";
 import { HomePage } from "../../pages/home/HomePage";
@@ -33,7 +33,8 @@ import { PanelFavNewsPage } from "../../pages/panel/myFavNews/PanelFavNewsPage";
 import { PanelSecurityPage } from "../../pages/panel/security/PanelSecurityPage";
 import { AboutUsPage } from "../../pages/aboutUs/AboutUsPage";
 import { ContactUsPage } from "../../pages/contactUs/ContactUsPage";
-import { MyCoursePage } from "../../pages/panel/MyCourse/MyCoursePage";
+// import { MyCoursePage } from "../../pages/panel/MyCourse/MyCoursePage";
+import {MyCoursePage} from "../../pages/panel/myCourse/MyCoursePage"
 import { MyReserveCoursesPage } from "../../pages/panel/myReserveCourses/myReserveCoursesPage";
 import { TeachersPage } from "../../pages/teachers/TeachersPage";
 import { TeacherDetailPage } from "../../pages/teacherDetail/TeacherDetailPage";
