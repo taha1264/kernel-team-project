@@ -58,7 +58,7 @@ const TwoStepVerification = ({authProps}) => {
                     ) : buttonText}
                 </button>
 
-                <div className="flex items-center mt-[4%]">
+                <div className="flex flex-wrap items-center gap-2 mt-[4%]">
                         {/* the timer */}
                         <div
                             className='
@@ -72,7 +72,7 @@ const TwoStepVerification = ({authProps}) => {
                                 02:20
                             </span>
                         </div>
-                        <div className='ms-[2%] text-[#3772FF] underline font-bold cursor-pointer'>{t("auth.form.resendCode")}</div>
+                        <div className='text-sm md:text-base text-[#3772FF] underline font-bold cursor-pointer'>{t("auth.form.resendCode")}</div>
 
                     {linkTo && <Link
                         to={linkTo}
