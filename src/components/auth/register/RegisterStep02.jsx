@@ -15,7 +15,7 @@ const RegisterStep02 = () => {
 
     const phoneField = {
         name:"PhoneNumber",
-        type:"tell",
+        type:"tel",
         holder: t("auth.fields.phone.placeholder"),
         label: t("auth.fields.phone.label"),
     }
@@ -85,12 +85,12 @@ const RegisterStep02 = () => {
 
     return (
         <div ref={layoutRef}>
-        <div className="w-[88%] md:w-[100%] max-w-xl h-auto md:h-[85%]">
-            <h1 className='text-3xl md:text-4xl font-bold mb-2 text-[#272727] whitespace-nowrap'>
+        <div className="w-[88%] max-md:mx-auto md:w-[100%] max-w-xl h-auto md:h-[85%]">
+            <h1 className='text-2xl sm:text-3xl md:text-4xl font-bold mb-2 text-[#272727] text-balance'>
                 {t("auth.register.step02.title")}
             </h1>
 
-            <p className='text-[#787878] text-ms my-4 md:my-6 py-1 md:py-2 whitespace-nowrap'>
+            <p className='text-[#787878] text-base my-4 md:my-6 py-1 md:py-2'>
                     {t("auth.register.step02.subtitle")}
             </p>
 

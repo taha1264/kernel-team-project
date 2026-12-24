@@ -47,7 +47,7 @@ const AuthLayout = () => {
 
             <img className="order-1 w-8 self-start ms-6 mt-8 md:hidden" src={authLayoutLogo}/>
 
-            <div className="order-3 w-full pt-8 pb-10 md:order-0 md:w-[42%] md:h-full md:fixed md:rtl:right-0 md:ltr:left-0 md:top-0 md:bg-[#E4E4E4] md:p-0">
+            <div className="order-3 w-full pt-8 pb-24 md:order-0 md:w-[42%] md:h-full md:fixed md:rtl:right-0 md:ltr:left-0 md:top-0 md:bg-[#E4E4E4] md:p-0">
 
                 {/* logo (desktop) */}
                 <div className="hidden md:flex w-[80%] mx-auto mt-[12%] text-[#3772FF] text-lg font-bold justify-start items-center gap-[8%]">

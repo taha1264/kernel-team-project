@@ -22,7 +22,7 @@ const AuthFields = ({field}) => {
                     focus:border-[#5751E1] p-[2%] leading-normal shadow
                 "
                 style= {{
-                    backgroundImage: `url("${field.icon}")`,
+                    backgroundImage: field.icon && `url("${field.icon}")`,
                     backgroundSize: "4%",
                     backgroundPosition: isRtl ? "96.5% center" : "3.5% center",
                     backgroundRepeat: "no-repeat"

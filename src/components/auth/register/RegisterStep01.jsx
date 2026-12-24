@@ -64,14 +64,14 @@ const RegisterStep01 = () => {
 
     return (
         <div ref={layoutRef}>
-        <div className="w-[88%] md:w-[100%] max-w-xl h-auto md:h-[85%]">
-            <h1 className='text-3xl md:text-4xl font-bold mb-2 text-[#272727] whitespace-nowrap'>
+        <div className="w-[88%] max-md:mx-auto md:w-[100%] max-w-xl h-auto md:h-[85%]">
+            <h1 className='text-2xl sm:text-3xl md:text-4xl font-bold mb-2 text-[#272727] text-balance'>
                 {t("auth.register.step01.title")}
             </h1>
 
             <p className='text-[#787878] text-base md:text-lg my-4 md:my-6 p-1 md:p-2'>
                 {t("auth.register.step01.subtitleLine1")}
-                <br/>
+                {" "}<br className="max-md:hidden"/>
                 {t("auth.register.step01.subtitleLine2")}
             </p>
             

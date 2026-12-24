@@ -110,8 +110,8 @@ const RegisterStep03 = () => {
 
     return (
         <div ref={layoutRef}>
-        <div className="w-[88%] md:w-[80%] max-w-xl h-auto md:h-[85%]">
-            <h1 className='text-3xl md:text-4xl font-bold mb-2 text-[#272727] whitespace-nowrap'>
+        <div className="w-[88%] max-md:mx-auto md:w-[80%] max-w-xl h-auto md:h-[85%]">
+            <h1 className='text-2xl sm:text-3xl md:text-4xl font-bold mb-2 text-[#272727] text-balance'>
                 {t("auth.register.step03.title")}
             </h1>
 

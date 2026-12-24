@@ -13,21 +13,22 @@ const VerificationField = ({verificationField}) => {
 
     return (
         <Fragment>
-            <label className="text-xl mr-auto"> {label} </label>
+            <label className="text-sm md:text-xl font-bold md:font-normal"> {label} </label>
             <div dir="ltr" className="mt-[4%]">
                 <OTPInput
                     value={values[name]}
                     onChange={(value) => setFieldValue(name , value)}
                     numInputs={6}
-                    renderSeparator={<span></span>}
+                    containerStyle={{ justifyContent: "center", gap: "2%" }}
                     renderInput={(props , index) => <input 
                         {...props}
                         id={`otp-${index}`}
                         name={`otp-${name}`}
-                        className='rounded-xl bg-(--color-squareFooter) mx-auto text-center shadow'
+                        className='rounded-xl min-w-0 bg-(--color-squareFooter) text-center text-xl shadow'
                     />}
                     inputStyle={{
-                        width: "65px",
+                        width: "100%",
+                        maxWidth: "65px",
                         height: "70px"
                     }}
                 />
