@@ -121,8 +121,12 @@ const NewsCommentCard = (props) => {
     // add reply comment
     const createNewsReply = useMutation({
         mutationFn: addNewsReply,
-        onSuccess: () => {
-            toast.success(t("comments.awaitingApproval")),
+        onSuccess: (res) => {
+            if (res?.success === false) {
+                toast.error(res?.message || t("comments.problem"))
+                return
+            }
+            toast.success(res?.message || t("comments.awaitingApproval"))
             queryClient.invalidateQueries({
                 queryKey:["newsList"]
             })
@@ -184,7 +188,11 @@ const NewsCommentCard = (props) => {
                                 parentId: id
                             }}
                             validationSchema={validationSchema}
-                            onSubmit={(values) => createNewsReply?.mutate(values)}
+                            onSubmit={(values, { resetForm }) => createNewsReply.mutate(values, {
+                                onSuccess: (res) => {
+                                    if (res?.success !== false) resetForm()
+                                },
+                            })}
                         >
                             <Form className="flex flex-col gap-2">
 

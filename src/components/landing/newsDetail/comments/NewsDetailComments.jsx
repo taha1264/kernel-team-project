@@ -41,8 +41,12 @@ export const NewsDetailComments = ({newsData}) => {
 
     const createNewsComment = useMutation({
         mutationFn: addNewsComment,
-        onSuccess: () => {
-            toast.success(t("comments.awaitingApproval")),
+        onSuccess: (res) => {
+            if (res?.success === false) {
+                toast.error(res?.message || t("comments.problem"))
+                return
+            }
+            toast.success(res?.message || t("comments.awaitingApproval"))
             queryClient.invalidateQueries({
                 
                 queryKey:["newsList"]
@@ -107,7 +111,11 @@ export const NewsDetailComments = ({newsData}) => {
                             userId: profileInfo?.id
                         }}
                         validationSchema={validationSchema}
-                        onSubmit={(values) => createNewsComment?.mutate(values)}
+                        onSubmit={(values, { resetForm }) => createNewsComment.mutate(values, {
+                            onSuccess: (res) => {
+                                if (res?.success !== false) resetForm()
+                            },
+                        })}
                     >
                         <Form className="flex flex-col gap-2">
 
