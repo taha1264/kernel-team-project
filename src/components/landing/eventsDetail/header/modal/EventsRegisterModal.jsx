@@ -16,7 +16,7 @@ const EventsRegisterModal = ({showModal , setShowModal}) => {
                 fixed left-1/2 
                 -translate-x-1/2 translate-y-1/2
                 ${showModal ? "bottom-1/2" : "-bottom-1/2"}
-                w-100 h-90 transition-all duration-500
+                w-[min(25rem,calc(100vw-1.5rem))] min-h-90 gap-4 transition-all duration-500
                 bg-white shadow-[0_0_30px_#777] p-4 
                 flex flex-col items-center justify-between 
                 z-50 rounded-2xl text-center
@@ -24,15 +24,15 @@ const EventsRegisterModal = ({showModal , setShowModal}) => {
             dir={i18n.dir()}
         >
             
-            <div className="py-2 px-4 w-full bg-(--color-done2) rounded-4xl text-nowrap text-white text-[15px] flex items-center gap-1">
+            <div className="py-2 px-4 w-full bg-(--color-done2) rounded-4xl text-white text-[15px] flex items-center justify-center gap-1">
                 {t("coursesDetail.modal.success")}
                 <img src={checkIcon} className="h-5" />
             </div>
 
-            <div className="w-full h-fit flex items-start justify-center gap-3">
+            <div className="w-full h-fit flex items-start justify-center gap-1 sm:gap-3">
 
                 <div className="mt-7 flex items-center">
-                    <span className="w-22 border-b-2 border-dashed"></span>
+                    <span className="w-6 sm:w-22 border-b-2 border-dashed"></span>
                     {">"}
                 </div>
                 
@@ -44,7 +44,7 @@ const EventsRegisterModal = ({showModal , setShowModal}) => {
                 </div>
 
                 <div className="mt-7 flex items-center">
-                    <span className="w-22 border-b-2 border-dashed"></span>
+                    <span className="w-6 sm:w-22 border-b-2 border-dashed"></span>
                     {">"}
                 </div>
 
@@ -65,7 +65,7 @@ const EventsRegisterModal = ({showModal , setShowModal}) => {
                 />
             </p>
 
-            <div className="flex items-center justify-between w-full">
+            <div className="flex flex-wrap items-center justify-between gap-2 w-full">
 
                 <button 
                     onClick={() => {
@@ -73,7 +73,7 @@ const EventsRegisterModal = ({showModal , setShowModal}) => {
                         navigate("/panel/myReserveCourses")
                     }}
                     className="
-                        py-2 px-10 rounded-4xl 
+                        py-2 px-6 sm:px-10 rounded-4xl 
                         bg-(--color-primary) hover:bg-(--color-boxHeaderAccount) 
                         text-white cursor-pointer 
                         transition-colors shadow

@@ -21,7 +21,7 @@ const ConfirmModal = (props) => {
                 fixed left-1/2 
                 -translate-x-1/2 translate-y-1/2
                 ${exitBlocker?.state === "blocked" ? "bottom-1/2" : showModal ? "bottom-1/2" : "-bottom-1/2"}
-                w-100 h-90 transition-all duration-500
+                w-[min(25rem,calc(100vw-1.5rem))] h-90 transition-all duration-500
                 bg-white shadow-[0_0_30px_#777] p-9 
                 flex flex-col items-center justify-between 
                 z-50 rounded-2xl text-center

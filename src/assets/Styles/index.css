@@ -62,7 +62,5 @@
 
 @media (max-width: 1023px) {
   body:has(.panel-layout-header) button[title="چت با کیان"] { bottom: 5rem; }
-  div[dir="rtl"].fixed.w-100 { margin: 0; top: 0.75rem; left: 0.75rem; width: calc(100vw - 1.5rem); min-height: 0; height: min(30rem, calc(100dvh - 1.5rem)); z-index: 60; }
-  div[dir="rtl"].fixed.w-100 textarea { width: calc(100% - 3.5rem); }
   .handle-notice-btn ~ .absolute { position: fixed; top: 5rem; left: 0.75rem; right: 0.75rem; width: auto; max-width: none; }
 }
